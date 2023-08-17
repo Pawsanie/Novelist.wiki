@@ -1,11 +1,5 @@
 # Pygame Visual Novel:
 
-## Required:
-The application code is written in python and obviously depends on it.<br>
-**Python** version 3.6 [Python Software Foundation License / (with) Zero-Clause BSD license (after 3.8.6 version Python)]:
-* :octocat:[Python GitHub](https://github.com/python)
-* :bookmark_tabs:[Python internet page](https://www.python.org/)
-
 ## How to run the application:
 To run the application, you need to run the 'Visual_novel_game.py' script with your shell.<br>
 **Example of shell command:**<br>
