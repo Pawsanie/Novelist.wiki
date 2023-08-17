@@ -1,24 +1,5 @@
 # Pygame Visual Novel:
 
-This repository contains the source code to create a Visual Novel game based on minimal edits using Python if it needed.<br/>
-And just setting up a few json files.
-
-I was inspired to develop this code by the inability to use [RenPy](https://www.renpy.org/) to create a game in the form in which I want.<br>
-As well as not wanting to learn RenPy scripting language.
-
-In addition, writing your own game, almost from scratch, is quite interesting.
-
-:warning:The code probably needs some light refactoring.:warning: <br>
-:warning:Please note that some non-game features are not fully implemented.:warning:
-
-## Disclaimer:
-:warning:**Using** some or all of the elements of this code, **You** assume **responsibility for any consequences!**<br>
-
-:warning:The **licenses** for the technologies on which the code **depends** are subject to **change by their authors**.<br><br>
-
-___
-<br>
-
 ## Required:
 The application code is written in python and obviously depends on it.<br>
 **Python** version 3.6 [Python Software Foundation License / (with) Zero-Clause BSD license (after 3.8.6 version Python)]:
@@ -613,7 +594,3 @@ Appears due to extra information in the sRGB profile when converting to PNG.<br>
 Because of this, after the program ends, a warning message appears in the terminal.<br>
 Actually this warning is not an error. I'm just too lazy to re-save the sprite blanks correctly...<br>
 Don't be like me and save your sprites correctly!
-
-***
-
-**Thank you** for your interest in my work.<br><br>
