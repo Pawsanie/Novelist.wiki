@@ -6,20 +6,6 @@ The application code is written in python and obviously depends on it.<br>
 * :octocat:[Python GitHub](https://github.com/python)
 * :bookmark_tabs:[Python internet page](https://www.python.org/)
 
-## Required Packages:
-**PyGame** [GNU LGPL version 2.1]:
-* :octocat:[PyGame GitHub](https://github.com/pygame/pygame)
-* :bookmark_tabs:[Pygame internet page](https://www.pygame.org/news)
-
-Used to create windows, surfaces and draw them on top of each other.<br>
-Also for flipping the screen and drawing the window icon.
-
-
-## Installing the Required Packages:
-```bash
-pip install pygame
-```
-
 ## How to run the application:
 To run the application, you need to run the 'Visual_novel_game.py' script with your shell.<br>
 **Example of shell command:**<br>
