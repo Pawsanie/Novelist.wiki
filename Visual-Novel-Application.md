@@ -1,5 +1,3 @@
-# Pygame Visual Novel:
-
 ## How to run the application:
 To run the application, you need to run the 'Visual_novel_game.py' script with your shell.<br>
 **Example of shell command:**<br>
